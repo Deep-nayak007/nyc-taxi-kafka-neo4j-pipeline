@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local data/artifacts
+*.parquet
+*.zip
+
+# Duplicate downloaded copies
+data_producer (2).py
+grader (2).md
+kafka-setup (3).yaml
+neo4j-service (2).yaml
+tester (3).py
+
+# Logs
+*.log
